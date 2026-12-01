@@ -1,0 +1,30 @@
+# Python & Backend
+backend/venv/
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.sqlite
+*.db
+backend/instance/*.db
+backend/instance/*.sqlite
+backend/uploads/*
+!backend/uploads/.gitkeep
+backend/.env
+.env
+
+# Node & Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+yarn-debug.log*
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+.pytest_cache/

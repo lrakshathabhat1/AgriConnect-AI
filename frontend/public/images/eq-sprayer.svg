@@ -1,0 +1,8 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" fill="none">
+  <rect width="400" height="260" rx="16" fill="#EAF4E9"/>
+  <circle cx="200" cy="112" r="58" fill="#26734D" stroke="#174D35" stroke-width="4" stroke-opacity="0.22"/>
+  <path d="M168 124C168 92 192 70 232 70C232 104 208 128 176 128C173 128 170 127 168 124Z" fill="#E9A23B" fill-opacity="0.88"/>
+  <path d="M168 134C182 116 202 96 226 78" stroke="#EAF4E9" stroke-width="4" stroke-linecap="round"/>
+  <rect x="115" y="192" width="170" height="34" rx="17" fill="#174D35"/>
+  <text x="200" y="214" text-anchor="middle" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="600">Sprayer</text>
+</svg>
