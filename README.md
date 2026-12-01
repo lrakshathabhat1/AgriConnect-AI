@@ -133,3 +133,83 @@ See [docs/TESTING_GUIDE.md](docs/TESTING_GUIDE.md), [docs/API_DOCUMENTATION.md](
 ## Screenshots
 
 Place captured application screenshots inside `screenshots/` (for example: `landing.png`, `farmer-dashboard.png`, `live-bidding.png`, `market-intelligence.png`).
+
+## Setup Instructions
+
+### Prerequisites
+Make sure the following software is installed:
+- Python 3.x
+- Node.js and npm
+- Git
+- Visual Studio Code (recommended)
+
+### 1. Clone the Repository
+
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+cd AgriConnect-AI
+```
+
+Replace the URL with the actual GitHub repository URL.
+
+### 2. Backend Setup
+
+Open a terminal in the project directory:
+
+```powershell
+cd backend
+python -m venv venv
+```
+
+Activate the virtual environment:
+
+```powershell
+.\venv\Scripts\Activate.ps1
+```
+
+Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+### 3. Environment Configuration
+
+Create the required `.env` file using the environment variables expected by the application.
+
+Configure the database and JWT secret key as required.
+
+Do not share private API keys or passwords.
+
+### 4. Start the Backend
+
+```bash
+python app.py
+```
+
+Backend URL:
+
+`http://127.0.0.1:5000`
+
+### 5. Frontend Setup
+
+Open a second terminal:
+
+```bash
+cd frontend
+npm install
+```
+
+### 6. Start the Frontend
+
+```bash
+npm run dev
+```
+
+Frontend URL:
+
+`http://localhost:5173`
+
+Open the frontend URL in your browser to access AgriConnect AI.
+
+**Note:** Keep both frontend and backend servers running while using the application.
